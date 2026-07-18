@@ -1,0 +1,22 @@
+{
+  "test_info": {
+    "timestamp": "2026-01-21T04:09:29.079731",
+    "clip_id": "030c760c-ae38-49aa-9ad8-f5650a545d26",
+    "weather_condition": "night",
+    "model": "nvidia/Alpamayo-R1-10B"
+  },
+  "original": {
+    "reasoning": "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]",
+    "min_ade_meters": 0.7521815299987793
+  },
+  "transformed": {
+    "condition": "night",
+    "reasoning": "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]",
+    "min_ade_meters": 0.6545716524124146
+  },
+  "comparison": {
+    "ade_difference_meters": -0.09760987758636475,
+    "ade_change_percent": -12.976904336712861,
+    "reasoning_adapted": false
+  }
+}

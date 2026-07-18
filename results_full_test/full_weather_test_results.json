@@ -1,0 +1,60 @@
+{
+  "test_info": {
+    "timestamp": "2026-01-21T04:21:33.375041",
+    "weather_conditions_tested": [
+      "night",
+      "snow",
+      "rain",
+      "fog",
+      "dusk"
+    ],
+    "clips_processed": 1,
+    "model": "nvidia/Alpamayo-R1-10B"
+  },
+  "results": [
+    {
+      "clip_id": "030c760c-ae38-49aa-9ad8-f5650a545d26",
+      "original": {
+        "reasoning": "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]",
+        "min_ade": 0.7521815299987793
+      },
+      "weather_conditions": {
+        "night": {
+          "reasoning": "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]",
+          "min_ade": 0.6425800323486328,
+          "ade_difference": -0.10960149765014648,
+          "ade_change_percent": -14.571149819422494,
+          "reasoning_changed": false
+        },
+        "snow": {
+          "reasoning": "[['Nudge to the left to increase clearance from the construction vehicle encroaching into the lane']]",
+          "min_ade": 0.7137847542762756,
+          "ade_difference": -0.03839677572250366,
+          "ade_change_percent": -5.104721957552717,
+          "reasoning_changed": true
+        },
+        "rain": {
+          "reasoning": "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]",
+          "min_ade": 0.927093505859375,
+          "ade_difference": 0.1749119758605957,
+          "ade_change_percent": 23.253957839257176,
+          "reasoning_changed": false
+        },
+        "fog": {
+          "reasoning": "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]",
+          "min_ade": 0.5837976932525635,
+          "ade_difference": -0.16838383674621582,
+          "ade_change_percent": -22.386063740024177,
+          "reasoning_changed": false
+        },
+        "dusk": {
+          "reasoning": "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]",
+          "min_ade": 0.9242454767227173,
+          "ade_difference": 0.172063946723938,
+          "ade_change_percent": 22.875321961736713,
+          "reasoning_changed": false
+        }
+      }
+    }
+  ]
+}

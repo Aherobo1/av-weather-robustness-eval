@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-01-19T21:30:54.752791",
+  "model": "nvidia/Alpamayo-R1-10B",
+  "description": "Alpamayo-R1 driving reasoning demonstration using NVIDIA PhysicalAI-AV dataset",
+  "weather_application_note": "This demonstrates Alpamayo's Chain-of-Causation reasoning for autonomous driving. The model analyzes visual scenes and produces actionable driving decisions. For weather-transformed images (night, fog, rain, snow), the same reasoning pipeline applies - the model would analyze visibility conditions, road hazards, and adjust trajectory recommendations accordingly.",
+  "results": [
+    {
+      "clip_id": "030c760c-ae38-49aa-9ad8-f5650a545d26",
+      "status": "success",
+      "reasoning": [
+        "[['Nudge to the left to increase clearance from the construction cones encroaching into the lane']]"
+      ],
+      "min_ade_meters": 0.7521815299987793,
+      "pred_trajectory_shape": [
+        1,
+        1,
+        1,
+        64,
+        3
+      ]
+    }
+  ]
+}
